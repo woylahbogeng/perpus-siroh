@@ -1,0 +1,9 @@
+.judul{font-family:Georgia,serif;font-weight:700}
+.latar{background:linear-gradient(#022c2299,#022c22cc),url(../img/gedung.jpg) center 40%/cover,#064e3b}
+.kartu{background:#fff;border:1px solid #a7f3d0;border-radius:.75rem;padding:1.25rem}
+.isian{width:100%;border:1px solid #6ee7b7;border-radius:.5rem;padding:.55rem .75rem}
+.tombol{background:#065f46;color:#fff;border-radius:.5rem;padding:.5rem 1rem}
+.tombol:disabled{opacity:.4}
+.menu{padding:.4rem .75rem;border-radius:.5rem;text-align:left}
+.menu:hover,.menu.aktif{background:#047857}
+.grid-buku{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr))}
