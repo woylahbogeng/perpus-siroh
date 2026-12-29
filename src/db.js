@@ -1,6 +1,7 @@
 const mysql = require('mysql2/promise');
 const e = process.env;
-const cfg = { host: e.DB_HOST, port: e.DB_PORT, user: e.DB_USER, password: e.DB_PASSWORD };
+const ssl = e.DB_SSL === 'true' ? { minVersion: 'TLSv1.2' } : undefined;
+const cfg = { host: e.DB_HOST, port: e.DB_PORT, user: e.DB_USER, password: e.DB_PASSWORD, ssl };
 const pool = mysql.createPool({ ...cfg, database: e.DB_NAME, dateStrings: true });
 
 async function init() {
