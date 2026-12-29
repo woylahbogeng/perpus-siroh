@@ -55,7 +55,7 @@ async function daftarPinjaman(userId) {
 }
 
 async function infoGoogle(judul, penulis) {
-  const key = process.env.GOOGLE_BOOKS_KEY;
+  const key = (process.env.GOOGLE_BOOKS_KEY || '').length > 1 ? process.env.GOOGLE_BOOKS_KEY : '';
   const url = 'https://www.googleapis.com/books/v1/volumes?maxResults=1&q=' +
     encodeURIComponent(`${judul} ${penulis}`) + (key ? `&key=${key}` : '');
   const r = await fetch(url, { signal: AbortSignal.timeout(8000) }).catch(() => null);
